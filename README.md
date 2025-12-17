@@ -1,6 +1,6 @@
-# Palatino Architecture
+# Palatino Wealth Architecture
 
-**Palatino Architecture** describes the system design behind Palatino — a technology-forward private wealth and protection platform that integrates human advisory judgment with AI-driven intelligence to deliver clarity, coordination, and long-term financial resilience.
+**Palatino Wealth Architecture** describes the system design behind Palatino — a technology-forward private wealth and protection platform that integrates human advisory judgment with AI-driven intelligence to deliver clarity, coordination, and long-term financial resilience.
 
 This repository outlines how Palatino’s architecture supports high-income individuals, families, and business owners through structured planning, protection analysis, and intelligent decision support.
 
